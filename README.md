@@ -70,7 +70,7 @@ python monitor.py
 ![Dashboard](screenshots/Dashboard.png)
 
 ### Folder Analysis
-![Folder Analysis](screenshots/Folder Analysis.png)
+![Folder Analysis](screenshots/FolderAnalysis.png)
 
 
 ## 🔮 Future Improvements
