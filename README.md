@@ -67,13 +67,11 @@ python monitor.py
 ## 📸 Screenshots
 
 ### Health Dashboard
-![Dashboard](screenshots/dashboard.png)
+![Dashboard](screenshots/Dashboard.png)
 
 ### Folder Analysis
-![Folder Analysis](screenshots/folder_analysis.png)
+![Folder Analysis](screenshots/Folder Analysis.png)
 
-### Smart Recommendations
-![Recommendations](screenshots/recommendations.png)
 
 ## 🔮 Future Improvements
 
